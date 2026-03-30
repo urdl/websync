@@ -102,16 +102,16 @@ module.exports = function (toolkit) {
         isPrevPathBlank: function (paths, path) {
             if (!paths || !path || paths.length < 2) return false;
 
-            var prevPath = prevPath(paths, path);
-            if (!prevPath) return false;
-            return isBlank(prevPath);
+            var p = prevPath(paths, path);
+            if (!p) return false;
+            return isBlank(p);
         },
         isNextPathBlank: function (paths, path) {
             if (!paths || !path || paths.length < 2) return false;
 
-            var nextPath = nextPath(paths, path);
-            if (!nextPath) return false;
-            return isBlank(nextPath);
+            var p = nextPath(paths, path);
+            if (!p) return false;
+            return isBlank(p);
         },
         getAllPrevBlankPaths: getAllPrevBlankPaths,
         getAllNextBlankPaths: getAllNextBlankPaths,
