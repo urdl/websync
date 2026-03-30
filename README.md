@@ -1,5 +1,6 @@
 # **websync is no longer maintained**
 Feel free to use websync if it works for you, otherwise you need to make a fork and fix any and all issues without my help.
+"This is a fork of [Link zum Original], which is no longer maintained. I am updating this version for my own use cases."
 
 # **websync**
 
